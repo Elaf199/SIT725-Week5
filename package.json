@@ -4,15 +4,29 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "mocha --reporter spec"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
   "dependencies": {
     "express": "^5.1.0"
-  }
+  },
+  "devDependencies": {
+    "chai": "^6.0.1",
+    "mocha": "^11.7.2",
+    "request": "^2.88.2"
+  },
+  "directories": {
+    "test": "test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Elaf199/SIT725-Week5.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Elaf199/SIT725-Week5/issues"
+  },
+  "homepage": "https://github.com/Elaf199/SIT725-Week5#readme",
+  "description": ""
 }
-
-
